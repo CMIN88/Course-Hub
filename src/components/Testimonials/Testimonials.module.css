@@ -1,0 +1,111 @@
+.testimonials {
+  padding: 100px 24px;
+  background: white;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #FFF9E6;
+  color: #FFA726;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.badge svg {
+  color: #FFA726;
+}
+
+.header h2 {
+  font-size: 48px;
+  font-weight: 800;
+  color: #1E2532;
+  margin: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.testimonialCard {
+  background: white;
+  border: 3px dashed #FFA726;
+  border-radius: 20px;
+  padding: 36px;
+  transition: all 0.4s ease;
+}
+
+.testimonialCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(255, 167, 38, 0.15);
+  border-style: solid;
+}
+
+.rating {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 20px;
+}
+
+.star {
+  color: #FFA726;
+}
+
+.testimonialCard p {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.7;
+  margin: 0 0 24px 0;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-top: 24px;
+  border-top: 1px solid #E5E7EB;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.authorInfo h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1E2532;
+  margin: 0 0 4px 0;
+}
+
+.authorInfo p {
+  font-size: 13px;
+  color: #1DBBB4;
+  margin: 0;
+}
+
+@media (max-width: 968px) {
+  .container {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .header h2 {
+    font-size: 36px;
+  }
+}

@@ -1,0 +1,307 @@
+.hero {
+  background: linear-gradient(135deg, #FFF9F5 0%, #FFFFFF 100%);
+  padding: 80px 24px 120px;
+  position: relative;
+  overflow: hidden;
+  min-height: 700px;
+}
+
+.backgroundLayer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.bgBirds {
+  position: absolute;
+  top: 60px;
+  right: 100px;
+  width: 300px;
+  height: auto;
+  opacity: 1;
+  z-index: 1;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+  position: relative;
+  z-index: 10;
+}
+
+.content h1 {
+  font-size: 64px;
+  font-weight: 800;
+  color: #1E2532;
+  line-height: 1.2;
+  margin: 0 0 24px 0;
+}
+
+.content p {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 40px;
+  max-width: 500px;
+}
+
+.actions {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.primaryButton {
+  background: #FFA726;
+  color: white;
+  border: none;
+  padding: 18px 40px;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 167, 38, 0.3);
+}
+
+.primaryButton:hover {
+  background: #FF9800;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 167, 38, 0.4);
+}
+
+.secondaryButton {
+  background: transparent;
+  border: none;
+  color: #1E2532;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.3s ease;
+}
+
+.secondaryButton:hover {
+  color: #1DBBB4;
+}
+
+.playIcon {
+  background: #1DBBB4;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(29, 187, 180, 0.3);
+  transition: all 0.3s ease;
+}
+
+.secondaryButton:hover .playIcon {
+  transform: scale(1.1);
+}
+
+/* Right Section */
+.rightSection {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: flex-end;
+}
+
+.imageContainer {
+  position: relative;
+  z-index: 5;
+}
+
+.girlImage {
+  width: 320px;
+  height: auto;
+  display: block;
+}
+
+.boyContainer {
+  position: relative;
+  margin-right: 60px;
+  z-index: 4;
+}
+
+.boyImage {
+  width: 280px;
+  height: auto;
+  display: block;
+}
+
+/* Stat Badges */
+.statBadge1 {
+  position: absolute;
+  top: -20px;
+  right: -40px;
+  background: white;
+  padding: 20px 24px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  z-index: 6;
+}
+
+.flowerIcon {
+  width: 50px;
+  height: 50px;
+}
+
+.statText {
+  display: flex;
+  flex-direction: column;
+}
+
+.statNumber {
+  font-size: 32px;
+  font-weight: 800;
+  color: #FFA726;
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: 13px;
+  color: #666;
+  font-weight: 500;
+  margin-top: 4px;
+}
+
+.statBadge2 {
+  position: absolute;
+  bottom: -30px;
+  left: -60px;
+  background: white;
+  padding: 24px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  text-align: center;
+  z-index: 5;
+  min-width: 180px;
+}
+
+.statBadge2 .statNumber {
+  font-size: 36px;
+  font-weight: 800;
+  color: #FFA726;
+  margin-bottom: 4px;
+}
+
+.statBadge2 .statLabel {
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.avatarGroup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.avatarGroup img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 3px solid white;
+  margin-left: -12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.avatarGroup img:first-child {
+  margin-left: 0;
+}
+
+.moreAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #1DBBB4;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  border: 3px solid white;
+  margin-left: -12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.waveform {
+  position: absolute;
+  bottom: -40px;
+  right: 40px;
+  width: 200px;
+  height: auto;
+  opacity: 0.6;
+  z-index: 2;
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+  .container {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+  
+  .content h1 {
+    font-size: 48px;
+  }
+  
+  .bgBirds {
+    width: 200px;
+    right: 20px;
+  }
+  
+  .rightSection {
+    align-items: center;
+  }
+  
+  .girlImage,
+  .boyImage {
+    width: 240px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 60px 24px 80px;
+  }
+  
+  .content h1 {
+    font-size: 36px;
+  }
+  
+  .actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .girlImage,
+  .boyImage {
+    width: 200px;
+  }
+  
+  .bgBirds {
+    opacity: 0.3;
+  }
+}
